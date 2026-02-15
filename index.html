@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login Banca Marconi</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="login-card">
+        <img src="LogoBM.jpg" alt="Logo Banca Marconi" class="logo">
+        
+        <h2>Banca Marconi</h2>
+
+        <form onsubmit="event.preventDefault(); controllaForm();">
+            
+            <div class="input-group">
+                <input type="text" id="username" placeholder="Username">
+            </div>
+
+            <div class="input-group">
+                <input type="password" id="password" placeholder="Password">
+            </div>
+
+            <div class="checkbox-container">
+                <input type="checkbox" id="remember">
+                <label for="remember">Remember me</label>
+            </div>
+
+            <button type="submit" class="btn-login">LOGIN</button>
+
+            <div id="messaggio-errore"></div>
+
+        </form>
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
