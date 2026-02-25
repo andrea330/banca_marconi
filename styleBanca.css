@@ -1,0 +1,109 @@
+/* GENERAL STYLES */
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f4f5f7; 
+}
+
+/* This is the magic class that hides the dashboard until login */
+.hidden {
+    display: none !important;
+}
+
+/* === LOGIN DESIGN === */
+.login-wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: #555e69; 
+}
+
+.login {
+    background-color: white;
+    width: 350px;
+    padding: 40px;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+}
+
+.top img { margin-bottom: 10px; }
+.top h2 { color: #333; font-size: 20px; font-weight: 500; margin-bottom: 30px; margin-top: 0; }
+
+.textCredenziali {
+    width: 100%; padding: 12px; margin-bottom: 15px;
+    border: 1px solid #ccc; border-radius: 5px;
+    box-sizing: border-box; font-size: 14px;
+}
+
+.checkboxClass { text-align: left; margin-bottom: 20px; font-size: 14px; color: #666; }
+
+.login-btn {
+    width: 100%; padding: 12px; background-color: #2b7de9;
+    color: white; border: none; border-radius: 5px;
+    font-size: 16px; font-weight: bold; cursor: pointer;
+}
+.login-btn:hover { background-color: #1a5bb8; }
+
+/* === DASHBOARD DESIGN === */
+.dashboard-wrapper {
+    display: flex;
+    height: 100vh;
+}
+
+.sidebar {
+    width: 250px;
+    background-color: #212c50; 
+    color: white;
+    display: flex;
+    flex-direction: column;
+}
+
+.logo-area { text-align: center; padding: 30px 0; }
+.logo-area h3 { margin-top: 10px; margin-bottom: 0; font-weight: normal; }
+
+.menu { list-style: none; padding: 0; margin: 0; flex-grow: 1; margin-top: 20px; }
+.menu li { padding: 15px 30px; cursor: pointer; font-size: 15px; margin-bottom: 5px; }
+.menu li:hover { background-color: #2e3d6e; }
+
+.menu li.active {
+    background-color: #2b7de9; 
+    border-radius: 0 10px 10px 0; 
+    margin-right: 15px;
+}
+
+.logout { padding: 20px 30px; cursor: pointer; margin-bottom: 20px; font-weight: bold;}
+.logout:hover { background-color: #2e3d6e; }
+
+.main-content {
+    flex-grow: 1;
+    padding: 50px;
+}
+
+.card {
+    background-color: white;
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+    max-width: 800px;
+}
+
+.card h2 { color: #212c50; margin-top: 0; }
+
+.saldo-banner {
+    background-color: #1e4599; 
+    color: white;
+    padding: 15px;
+    border-radius: 8px;
+    font-weight: bold;
+    font-size: 16px;
+    margin-top: 20px;
+    text-align: center;
+}
+
+.action-row { display: flex; gap: 15px; margin-top: 10px; }
+.action-row input { flex-grow: 1; padding: 10px; border: 1px solid #ccc; border-radius: 5px; }
+
+.btn-blue { background-color: #2b7de9; color: white; border: none; padding: 10px 20px; border-radius: 5px; cursor: pointer; font-weight: bold; }
+.btn-red { background-color: #d32f2f; color: white; border: none; padding: 10px 20px; border-radius: 5px; cursor: pointer; font-weight: bold; }

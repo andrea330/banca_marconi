@@ -2,40 +2,77 @@
 <html lang="it">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Login Banca Marconi</title>
-    <link rel="stylesheet" href="style.css">
+    <title>Banca Marconi</title>
+    <link rel="stylesheet" href="styleBanca.css">
 </head>
 <body>
 
-    <div class="login-card">
-        <img src="LogoBM.jpg" alt="Logo Banca Marconi" class="logo">
-        
-        <h2>Banca Marconi</h2>
-
-        <form onsubmit="event.preventDefault(); controllaForm();">
-            
-            <div class="input-group">
-                <input type="text" id="username" placeholder="Username">
+    <div id="login-section" class="login-wrapper">
+        <div class="login">
+            <div class="top">
+                <img src="LogoBM.jpg" alt="Logo" width="80">
+                <h2>BANCA MARCONI</h2>
             </div>
-
-            <div class="input-group">
-                <input type="password" id="password" placeholder="Password">
-            </div>
-
-            <div class="checkbox-container">
-                <input type="checkbox" id="remember">
-                <label for="remember">Remember me</label>
-            </div>
-
-            <button type="submit" class="btn-login">LOGIN</button>
-
-            <div id="messaggio-errore"></div>
-
-        </form>
+            <form id="loginForm">
+                <input class="textCredenziali" id="usernamejs" type="text" placeholder="Username">
+                <input class="textCredenziali" id="passwordjs" type="password" placeholder="Password">
+                <div class="checkboxClass">
+                    <label><input type="checkbox"> Remember me</label>
+                </div>
+                <button type="submit" class="login-btn">LOGIN</button>
+            </form>
+        </div>
     </div>
 
-    <script src="script.js"></script>
+    <div id="dashboard-section" class="dashboard-wrapper hidden">
+        
+        <div class="sidebar">
+            <div class="logo-area">
+                <img src="LogoBM.jpg" alt="Logo" width="50" style="border-radius: 50%;">
+                <h3 style="color: white;">Banca Marconi</h3>
+            </div>
+            
+            <ul class="menu">
+                <li class="active" id="nav-anagrafica" onclick="changeView('anagrafica')">👤 Anagrafica</li>
+                <li id="nav-versamento" onclick="changeView('versamento')">💰 Versamento</li>
+                <li id="nav-prelievo" onclick="changeView('prelievo')">💸 Prelievo</li>
+            </ul>
+            
+            <div class="logout" onclick="eseguiLogout()">
+                <span style="color: #ff6b6b;">Esci</span>
+            </div>
+        </div>
 
+        <div class="main-content">
+            
+            <div id="view-anagrafica" class="card view-section">
+                <h2>Benvenuto in Banca Marconi</h2>
+                <p>Seleziona una voce dal menu a sinistra per iniziare.</p>
+            </div>
+
+            <div id="view-versamento" class="card view-section hidden">
+                <h2>Effettua un Versamento</h2>
+                <div class="saldo-banner">Saldo Disponibile: € <span class="saldo-amount">1500</span></div>
+                <p style="margin-top: 20px;">Quanto vuoi versare?</p>
+                <div class="action-row">
+                    <input type="number" id="input-versamento" placeholder="Esempio: 50">
+                    <button class="btn-blue" onclick="eseguiOperazione('versa')">Conferma Versamento</button>
+                </div>
+            </div>
+
+            <div id="view-prelievo" class="card view-section hidden">
+                <h2>Effettua un Prelievo</h2>
+                <div class="saldo-banner">Saldo Disponibile: € <span class="saldo-amount">1500</span></div>
+                <p style="margin-top: 20px;">Quanto vuoi prelevare?</p>
+                <div class="action-row">
+                    <input type="number" id="input-prelievo" placeholder="Esempio: 20">
+                    <button class="btn-red" onclick="eseguiOperazione('preleva')">Conferma Prelievo</button>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <script src="scriptBancario.js"></script>
 </body>
 </html>
